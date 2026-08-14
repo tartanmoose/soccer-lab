@@ -1,0 +1,17 @@
+export const colors = {
+  bg: '#0a0a0a',
+  bgElevated: '#111111',
+  bgCard: '#121212',
+  border: '#262626',
+  primary: '#ffffff',
+  volt: '#ff5a1f',
+  accent: '#ff5a1f',
+  danger: '#ff4d4d',
+  warning: '#ffb020',
+  text: '#f4f4f4',
+  textMuted: '#8d8d8d',
+  textDim: '#5c5c5c',
+  white: '#ffffff',
+  chartLine: '#ff5a1f',
+  chartGrid: '#2a2a2a',
+};
